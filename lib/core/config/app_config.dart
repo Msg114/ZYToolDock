@@ -3,7 +3,7 @@ class AppConfig {
   AppConfig._();
 
   static const String appName = '中育ToolDock';
-  static const String appVersion = '1.7.1';
+  static const String appVersion = '1.7.2';
 
   /// 本地调试用的版本号覆盖（`--dart-define=TB_VERSION=1.4.0`）。
   /// dev 分支上的 appVersion 是占位 9.9.9，比服务端真实版本还"新"，
